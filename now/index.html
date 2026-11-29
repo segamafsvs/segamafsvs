@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="林予安的個人網站，收錄介面設計、前端開發與個人作品。">
+  <meta name="theme-color" content="#f7faff">
+  <title>林予安 YU-AN LIN｜個人作品集</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳至主要內容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="林予安，回首頁"><span class="brand-mark" aria-hidden="true">Y.</span> YU-AN LIN</a>
+      <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" hidden>選單 <span aria-hidden="true">☰</span></button>
+      <nav id="navigation" aria-label="主要導覽">
+        <a href="#home" aria-current="location">首頁</a>
+        <a href="#about">自我介紹</a>
+        <a href="#work">作品展示</a>
+        <a href="#contact">聯絡方式 <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">設計 × 前端開發</p>
+        <h1>你好，我是<br><span>林予安<span class="period">。</span></span></h1>
+        <p class="intro">我喜歡把複雜的需求理清，做成直覺好用的網站。從梳理內容、設計介面到寫下第一行程式，我都樂在其中。</p>
+        <div class="actions">
+          <a class="button primary" href="#work">瀏覽作品 <span aria-hidden="true">↘</span></a>
+          <a class="button secondary" href="#contact">聯絡我 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="art-dot"></div><div class="art-cross">+</div>
+        <div class="art-card"><span>Y<span class="art-period">.</span></span></div>
+        <div class="art-caption">YU-AN LIN <span></span> PORTFOLIO</div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-inner">
+        <div><p class="eyebrow">ABOUT ME</p><h2>關於我</h2></div>
+        <div>
+          <p>我專注於介面設計與前端開發，重視資訊層次、閱讀節奏，以及網站在不同螢幕上的使用體驗。</p>
+          <p>做專案時，我習慣先弄清楚使用者想完成什麼，再用小步迭代把想法做成可操作的介面。</p>
+          <ul class="skills" aria-label="技能"><li>介面設計</li><li>HTML &amp; CSS</li><li>JavaScript</li><li>響應式網頁</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="work container" id="work">
+      <p class="eyebrow">SELECTED WORK</p>
+      <h2>作品展示</h2>
+      <p class="section-copy">從資訊整理到互動設計，這三個示範專案各自解決一個日常問題。</p>
+      <div class="projects">
+        <article class="project">
+          <div class="project-art dashboard" aria-hidden="true"><div class="mini-window"><i></i><i></i><i></i><div class="bars"><b></b><b></b><b></b><b></b><b></b></div></div></div>
+          <div class="project-body">
+            <p class="project-kind">UI 設計</p><h3>日常帳本</h3>
+            <p>用圖表快速掌握每月支出。</p>
+            <details><summary>作品詳情</summary><p>將月度總覽與交易明細分層，讓使用者先看見消費趨勢，再找到單筆紀錄。</p></details>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-art itinerary" aria-hidden="true"><div class="mini-map"><i></i><b></b><b></b><b></b></div></div>
+          <div class="project-body">
+            <p class="project-kind">網頁設計</p><h3>城市散步</h3>
+            <p>為週末規劃一條步行路線。</p>
+            <details><summary>作品詳情</summary><p>把景點、交通資訊和步行時間整理成適合手機閱讀的路線卡片。</p></details>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-art focus" aria-hidden="true"><div class="mini-timer">25:00<i></i></div></div>
+          <div class="project-body">
+            <p class="project-kind">前端開發</p><h3>專注時光</h3>
+            <p>以番茄鐘安排工作與休息。</p>
+            <details><summary>作品詳情</summary><p>以大字顯示剩餘時間，將開始、暫停與重設放在容易觸及的位置。</p></details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-inner">
+        <div><p class="eyebrow">CONTACT</p><h2>聊聊你的想法</h2><p>有合作提案或想交流設計與前端開發，歡迎來信。</p></div>
+        <div class="contact-actions">
+          <a class="email" href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a>
+          <button class="button secondary copy" type="button" hidden>複製電子郵件</button>
+          <p class="copy-status" role="status"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="container footer"><span>© 林予安 · 個人作品集</span><a href="#home">回到頂端 ↑</a></footer>
+</body>
+</html>
