@@ -1,6 +1,6 @@
 # 繁體中文個人作品集
 
-網站位於 `now/`，使用 HTML、CSS 與 JavaScript。林予安、三項作品與 `hello@example.com` 都是示範資料。發布前請在 `now/index.html` 更新姓名、網站描述、作品內容及電子郵件連結。
+網站位於 `now/`，使用 HTML、CSS 與 JavaScript。林正傑、三項作品與 `hello@example.com` 都是示範資料。發布前請在 `now/index.html` 更新姓名、網站描述、作品內容及電子郵件連結。
 
 ## 本機預覽
 
